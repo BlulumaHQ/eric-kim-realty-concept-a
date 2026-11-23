@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowUpRight } from "lucide-react";
 import { SectionHeading } from "../site/SectionHeading";
 import { useI18n } from "@/lib/i18n";
-import vancouverImg from "@/assets/cities/vancouver.jpg";
+import vancouverImg from "@/assets/hero-vancouver.jpg";
 import burnabyImg from "@/assets/cities/burnaby.jpg";
 import richmondImg from "@/assets/cities/richmond.jpg";
 import coquitlamImg from "@/assets/cities/coquitlam.jpg";
